@@ -1,0 +1,1 @@
+# Virtual-Number-Infrastructure-in-2026-what-actually-impacts-OTP-reliability-
